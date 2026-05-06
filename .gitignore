@@ -1,5 +1,4 @@
-ccp-interface
-build/
+/ccp-interface
 web/presets.json
 .DS_Store
 __pycache__/

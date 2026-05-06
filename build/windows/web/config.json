@@ -1,0 +1,144 @@
+{
+  "groups": [
+    {
+      "controls": [
+        {
+          "cmd": "proj:power:on",
+          "label": "投影仪开",
+          "type": "button"
+        },
+        {
+          "cmd": "proj:power:off",
+          "label": "投影仪关",
+          "type": "button"
+        },
+        {
+          "cmd": "screen:down",
+          "label": "幕布降",
+          "type": "button"
+        },
+        {
+          "cmd": "screen:up",
+          "label": "幕布升",
+          "type": "button"
+        },
+        {
+          "cmd": "light:on",
+          "label": "灯光开",
+          "type": "button"
+        },
+        {
+          "cmd": "light:off",
+          "label": "灯光关",
+          "type": "button"
+        },
+        {
+          "cmd": "mode:meeting",
+          "label": "会议模式",
+          "type": "button"
+        },
+        {
+          "cmd": "all:off",
+          "danger": true,
+          "label": "离场全关",
+          "placeholder": false,
+          "type": "button"
+        },
+        {
+          "cmd": "阿道夫",
+          "label": "啊撒地方",
+          "type": "button"
+        },
+        {
+          "cmd": "",
+          "danger": false,
+          "label": "未命名",
+          "placeholder": true,
+          "type": "button"
+        },
+        {
+          "cmd": "",
+          "danger": false,
+          "label": " ",
+          "placeholder": true,
+          "type": "button"
+        },
+        {
+          "cmd": "",
+          "danger": true,
+          "label": "阿道夫",
+          "placeholder": false,
+          "type": "button"
+        }
+      ],
+      "ip": "192.168.1.50",
+      "name": "会议室 A",
+      "port": 8888
+    },
+    {
+      "controls": [
+        {
+          "cmd": "display:main:on",
+          "label": "主屏开",
+          "type": "button"
+        },
+        {
+          "cmd": "display:main:off",
+          "label": "主屏关",
+          "type": "button"
+        },
+        {
+          "cmd": "audio:on",
+          "label": "音响开",
+          "type": "button"
+        },
+        {
+          "cmd": "audio:off",
+          "label": "音响关",
+          "type": "button"
+        },
+        {
+          "cmd": "mode:welcome",
+          "label": "迎宾模式",
+          "type": "button"
+        },
+        {
+          "cmd": "艾弗森",
+          "label": "饭撒地方",
+          "type": "button"
+        }
+      ],
+      "ip": "192.168.1.60",
+      "name": "展示厅",
+      "port": 5000
+    },
+    {
+      "controls": [
+        {
+          "cmd": " sdf",
+          "label": "sadf",
+          "type": "button"
+        },
+        {
+          "cmd": "撒地方",
+          "label": "阿道夫",
+          "type": "button"
+        },
+        {
+          "cmd": "阿道夫",
+          "label": "撒地方",
+          "type": "button"
+        }
+      ],
+      "ip": "192.168.1.11",
+      "name": "啊啊啊",
+      "port": 8888
+    },
+    {
+      "controls": [],
+      "ip": "192.168.1.",
+      "name": "lll",
+      "port": 8888
+    }
+  ]
+}
