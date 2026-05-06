@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>中控面板</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="app">
+  <header>
+    <h1 id="header-title" title="编辑模式下点击修改名称">中控面板</h1>
+    <button id="btn-edit-toggle" class="btn-edit-toggle" title="编辑模式">⚙</button>
+  </header>
+
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>区域列表</h2>
+      </div>
+      <nav id="group-list">
+        <!-- Rendered by app.js -->
+      </nav>
+      <button class="add-btn add-group-btn" id="sidebar-add-group">+ 添加区域</button>
+    </aside>
+
+    <!-- Detail -->
+    <section class="detail" id="detail-panel">
+      <div id="detail-content">
+        <div class="detail-header">
+          <h2 id="detail-name"></h2>
+        </div>
+        <div id="control-list">
+          <!-- Rendered by app.js -->
+        </div>
+        <button class="add-btn add-ctrl-btn" id="detail-add-ctrl">+ 添加按钮</button>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+</main>
+
+<!-- Edit Modal -->
+<div id="modal-overlay" class="modal-overlay" hidden>
+  <div class="modal" id="modal-box">
+    <h3 id="modal-title"></h3>
+    <form id="modal-form"></form>
+    <div class="modal-actions">
+      <button type="button" class="btn-save" id="modal-save">保存</button>
+      <button type="button" class="btn-cancel" id="modal-cancel">取消</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
